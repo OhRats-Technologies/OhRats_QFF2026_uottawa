@@ -1,4 +1,4 @@
-FROM nginx:1.28-alpine
+FROM nginx:1.31-alpine
 
 COPY deploy/fireline/nginx.conf /etc/nginx/conf.d/default.conf
 COPY web/demo/ /usr/share/nginx/html/
